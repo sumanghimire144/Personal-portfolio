@@ -148,18 +148,25 @@ header .image{
     justify-content: center;
     align-items: center;
 }
+header .image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 header .image::before {
-    content: "0";
+    content: "";
     position: absolute;
+    width: 450px;
+    height: 450px;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    font-size: 38rem;
-    font-weight: 300;
-    line-height: 1;
-    color: #1d4ed8;
+    background-color: #1d4ed8;
     opacity: 0.2;
-    z-index: -100;
+    border-radius: 50%;
+    z-index: -1;
 }
 
 header .image img {
