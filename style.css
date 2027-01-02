@@ -144,24 +144,31 @@ header .contant p{
 }
 header .image{
     position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
-header .image::before{
-    content:"0";
+header .image::before {
+    content: "0";
     position: absolute;
-    top: 0;
+    top: 50%;
     left: 50%;
-    transform: translateX(-50%);
+    transform: translate(-50%, -50%);
     font-size: 38rem;
     font-weight: 300;
-    line-height: 20rem;
+    line-height: 1;
     color: #1d4ed8;
     opacity: 0.2;
     z-index: -100;
 }
+
 header .image img {
     max-width: 600px;
+    width: 100%;
     margin: auto;
+    position: relative;
 }
+
 section .header{
     margin-bottom: 1rem;
     color: #fff;
